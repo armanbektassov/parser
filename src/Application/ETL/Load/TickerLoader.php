@@ -7,7 +7,6 @@ namespace Application\ETL\Load;
 use Application\ETL\Transform\Dto\TickerRowDto;
 use Domain\Repository\TickerRepository;
 use Domain\Repository\FundamentalsRepository;
-use Ticker;
 
 class TickerLoader
 {
